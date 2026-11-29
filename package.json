@@ -2,7 +2,7 @@
 	"name": "splithome",
 	"private": true,
 	"version": "1.0.0",
-	"packageManager": "pnpm@10.33.1",
+	"packageManager": "pnpm@12.18.0",
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
