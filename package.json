@@ -28,7 +28,7 @@
 		"eslint-config-omichelsen": "^2.0.0",
 		"eslint-plugin-prettier": "5.5.7",
 		"prettier": "3.10.1",
-		"typescript": "^5.9.3",
+		"typescript": "^7.0.2",
 		"vite": "^8.4.0",
 		"vite-plugin-pwa": "^2.0.0"
 	},
